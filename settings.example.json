@@ -1,0 +1,16 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python ~/.claude/hooks/waste_guard.py",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}
